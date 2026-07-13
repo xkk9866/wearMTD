@@ -1,0 +1,79 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+.env
+
+# Editors / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Data & large artefacts
+data/
+logs/
+results/
+tmp/
+*.ckpt
+*.pt
+*.pth
+*.h5
+*.hdf5
+*.npz
+*.zip
+*.tar.gz
+
+# Pytest / caches
+.pytest_cache/
+pytest-cache-files-*/
+.mypy_cache/
+.ruff_cache/
+
+# LaTeX build junk
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+*.lof
+*.lot
+pdflatex*.fls
+
+# Paper and experiment-only working files
+paper/
+scripts/
+paper/**/*.bak*
+paper/**/_*.py
+paper/**/_extract/
+paper/**/learning_q1/
+paper/**/*_q1_exemplar.*
+paper/2.0/sensors/_page*.png
+paper/2.0/sensors/figures/__pycache__/
+
+# Local / unrelated trees
+专利/
+纸质/
+思路.md
+paper/ieee/
+paper/iswc*/
+paper/2.0/bibm/
+paper/2.0/Zhao*.pdf
+paper/2.0/output/
+paper/2.0/scripts/
+paper/fig1.png
+paper/refs.bib
+IEEEtran/
+IEEEtran_pkg/
+
